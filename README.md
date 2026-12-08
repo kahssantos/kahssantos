@@ -10,29 +10,18 @@ I’m starting my journey in programming and currently learning Python.
 
 🎯 My goals
 
-Develop my programming skills, explore new technologies and build a career in the tech field.
+Develop my programming skills, explore new technologies and build a career in the tech field. 💻 Technologies I'm learning
 
-🌱 Always learning, always growing!
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</p>
 
-<!--
-**kahssantos/kahssantos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🌱 Currently learning
 
-Here are some ideas to get you started:
+- Programming Logic
+- Algorithms
+- Python fundamentals
 
-💻 Technologies I’m learning
 
-* 🐍 Python
-* 🧠 Programming Logic
-* 📚 Algorithms
 
-🌱 Currently learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
