@@ -1,4 +1,4 @@
-<h1 align="center">&#127872 Hi, I'm Kah Santos! </h1>
+<h1 align="center">♡ Hi, I'm Kah Santos! ♡</h1>
 
 <p align="center">
   <i>Exploring technology, learning Python and enjoying every step of the journey.</i>
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  ୨ৎ ─────────────── ୨ৎ
+  ♡ ─────────────── ♡
 </p>
 
 <h3 align="center">Technologies I'm learning</h3>
@@ -39,8 +39,7 @@
 </p>
 
 <p align="center">
-  ୨ৎ ─────────────── ୨ৎ
-</p>
+ ♡ ─────────────── ♡
 
 <p align="center">
   <img src="https://img.shields.io/badge/ALWAYS-LEARNING-E6A6D8?style=for-the-badge">
@@ -53,7 +52,4 @@
 
 <h3 align="center">Thanks for visiting my profile!</h3>
 
-<p align="center">୨ৎ 🎀 ୨ৎ</p>
-
-
-
+<p align="center">♡ </p>
