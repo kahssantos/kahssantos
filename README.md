@@ -1,4 +1,4 @@
-<h1 align="center">୨ৎ Hi, I'm Kah Santos!🎀 </h1>
+<h1 align="center">&#127872 Hi, I'm Kah Santos! </h1>
 
 <p align="center">
   <i>Exploring technology, learning Python and enjoying every step of the journey.</i>
